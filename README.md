@@ -1,4 +1,4 @@
-# Robin AI (robin-ai)
+# Robin AI
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,112 +66,171 @@
 
 Robin AI is a London-headquartered legal intelligence platform founded in 2019 by former Clifford Chance disputes lawyer Richard Robinson and machine learning researcher James Clough. The platform automates contract review, drafting, search, obligation tracking, and structured extraction for enterprise legal teams via a Microsoft Word add-in, a web workspace, and a public REST API. Robin AI shipped on Anthropic's Claude models (Claude 3 entered the stack in March 2024) and processed 500k+ documents for customers including KPMG, PwC, Pfizer, GE, UBS, and PepsiCo, advertising 80% faster contract review and 3-second clause search. The company's public-facing Robin Legal Intelligence Platform API (openapi 3.1.0, version 0.2.0-dev, base URL https://api.robinai.com, X-API-Key auth) exposes Documents, Templates, Tables, Properties, and Groups — the Tables API is the flagship extraction surface that turns unstructured legal text into clean structured data tables for CLMs, CRMs, ERPs, BI dashboards, and risk engines. NOTE Robin AI collapsed in late 2025 after failing to close a $50M funding round; the managed services arm was acquired by Scissero in December 2025 and the engineering team was acqui-hired by Microsoft in January 2026 to strengthen Word's legal AI capabilities. This profile documents the API surface as it was published at robinai.com/robin-api.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/robin-ai/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/robin-ai/refs/heads/main/apis.yml)
+**Areas:** Legal · Legal Tech · Contract Review · Contract Analysis · Contract Lifecycle Management · Document Extraction · Structured Data · Legal AI · Artificial Intelligence · Word Add-In · Playbooks · Redlining
 
-## Scope
+## Robin AI on APIs.io
 
-- **Type:** Index
-- **Position:** Provider
-- **Access:** 3rd-Party
+Everything profiled for Robin AI is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/robin-ai/](https://apis.io/providers/robin-ai/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (5)
 
-- Legal
-- LegalTech
-- Contract Review
-- Contract Analysis
-- Contract Lifecycle Management
-- CLM
-- Document Extraction
-- Structured Data
-- Legal AI
-- Artificial Intelligence
-- Word Add-In
-- Playbook
-- Redlining
-- Obligation Tracking
-- Anthropic
-- Claude
+- [Robin AI Documents API](https://apis.io/apis/robin-ai/robin-ai-documents-api/) — Upload and manage legal documents
+- [Robin AI Groups API](https://apis.io/apis/robin-ai/robin-ai-groups-api/) — Organizational containers for documents and tables
+- [Robin AI Properties API](https://apis.io/apis/robin-ai/robin-ai-properties-api/) — Typed custom property definitions for documents
+- [Robin AI Tables API](https://apis.io/apis/robin-ai/robin-ai-tables-api/) — Bulk structured extraction from contract portfolios
+- [Robin AI Templates API](https://apis.io/apis/robin-ai/robin-ai-templates-api/) — Reusable prompt sets that drive Table extraction
 
-## Timestamps
+### Published properties
 
-- **Created:** 2026-05-24
-- **Modified:** 2026-05-24
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## APIs
+#### Agentic access (1)
 
-### Robin Legal Intelligence Platform API
+Which operations an agent can call, which act, and which need a human in the loop.
 
-Public REST API for Robin AI's Legal Intelligence Platform. Exposes the Tables extraction engine, Documents store, reusable extraction Templates, custom document Properties, and organizational Groups. All requests authenticate with an X-API-Key header against https://api.robinai.com. JSON responses use cursor pagination via `limit` and `starting_after`, support ISO 8601 date-range filters, and include clickable Citations linking extracted answers back to the originating contract span. The Tables endpoints are the primary surface for high-volume contract analytics — create a Table from a Template and a set of Document IDs, build it, then page through the Results to load structured answers into CLMs, CRMs, ERPs, BI dashboards, or risk engines.
+- [Robin Ai Agentic Access](https://apis.io/agentic-access/robin-ai/robin-ai-agentic-access/)
 
-- **Human URL:** [https://robinai.com/robin-api](https://robinai.com/robin-api)
-- **Base URL:** `https://api.robinai.com`
+#### JSON Schema (3)
 
-#### Tags
+The data models the API reads and writes.
 
-- Contracts
-- Documents
-- Tables
-- Templates
-- Properties
-- Groups
-- Extraction
-- Legal AI
+- [Robin AI Document](https://apis.io/schemas/robin-ai/robin-ai-document/)
+- [Robin AI Table](https://apis.io/schemas/robin-ai/robin-ai-table/)
+- [Robin AI Template](https://apis.io/schemas/robin-ai/robin-ai-template/)
 
-#### Properties
+#### JSON Structure (1)
 
-- [Documentation](https://robinai.com/robin-api)
-- [Documentation](https://robinai.com/news-and-resources/blog/introducing-robins-tables-api-unlock-structured-data-from-legal-documents)
-- [OpenAPI](openapi/robin-ai-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/robin-ai.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/robin-ai.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [JSON Schema](json-schema/robin-ai-document-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/robin-ai-table-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/robin-ai-template-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON-LD](json-ld/robin-ai-context.jsonld) — [JSON-LD](https://www.w3.org/TR/json-ld11/)
+Data models expressed in JSON Structure.
 
-## Common Properties
+- [Robin Ai Document Structure](https://apis.io/json-structure/robin-ai/robin-ai-document-structure/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Robin Ai Context](https://apis.io/jsonld/robin-ai/robin-ai-context/)
+
+#### Vocabulary (1)
+
+The provider's domain terms, defined.
+
+- [Robin AI Vocabulary](https://apis.io/vocabularies/robin-ai/robin-ai-vocabulary/)
+
+#### Examples (3)
+
+Example requests and responses.
+
+- [Robin Ai Create Document Example](https://apis.io/examples/robin-ai/robin-ai-create-document-example/)
+- [Robin Ai Create Table Example](https://apis.io/examples/robin-ai/robin-ai-create-table-example/)
+- [Robin Ai List Table Results Example](https://apis.io/examples/robin-ai/robin-ai-list-table-results-example/)
+
+#### Collections (6)
+
+Postman and Open Collection request collections.
+
+- [Robin Legal Intelligence Platform API](https://apis.io/collections/robin-ai/open-robin-ai/)
+- [Robin Legal Intelligence Platform Documents API](https://apis.io/collections/robin-ai/open-robin-ai-documents-api/)
+- [Robin Legal Intelligence Platform Documents Groups API](https://apis.io/collections/robin-ai/open-robin-ai-groups-api/)
+- [Robin Legal Intelligence Platform Documents Properties API](https://apis.io/collections/robin-ai/open-robin-ai-properties-api/)
+- [Robin Legal Intelligence Platform Documents Tables API](https://apis.io/collections/robin-ai/open-robin-ai-tables-api/)
+- [Robin Legal Intelligence Platform Documents Templates API](https://apis.io/collections/robin-ai/open-robin-ai-templates-api/)
+
+#### Governance rules (2)
+
+Spectral rulesets for the provider's contracts.
+
+- [Robin AI — jsonschema rules](https://apis.io/rules/robin-ai/robin-ai-jsonschema-spectral-rules/)
+- [Robin AI API Rules](https://apis.io/rules/robin-ai/robin-ai-rules/)
+
+#### Security (3)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Robin Ai Authentication](https://apis.io/security/robin-ai/robin-ai-authentication/)
+- [Robin Ai Domain Security](https://apis.io/security/robin-ai/robin-ai-domain-security/)
+- [Robin Ai Trust Center](https://apis.io/security/robin-ai/robin-ai-trust-center/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Robin Ai Plans Pricing](https://apis.io/plans/robin-ai/robin-ai-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Robin Ai Rate Limits](https://apis.io/rate-limits/robin-ai/robin-ai-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Robin Ai Finops](https://apis.io/finops/robin-ai/robin-ai-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://robinai.com)
-- [Portal](https://robinai.com/robin-api)
 - [Documentation](https://robinai.com/robin-api)
-- [Documentation](https://robinai.com/news-and-resources/blog/introducing-robins-tables-api-unlock-structured-data-from-legal-documents)
-- [Documentation](https://robinai.com/news-and-resources/robin-university/legal-intelligence-platform-an-ai-powered-hub-for-all-your-legal-data)
-- [Documentation](https://robinai.com/news-and-resources/robin-university/how-to-streamline-your-contract-review-with-robin-ai)
-- [Documentation](https://robinai.com/news-and-resources/guides-reports/legal-ai-buyers-guide)
-- [Sign Up](https://app.robinai.com)
-- [Sign Up](https://robinai.com/demo)
 - [Pricing](https://robinai.com/pricing)
-- [Plans](plans/robin-ai-plans-pricing.yml)
-- [Rate Limits](rate-limits/robin-ai-rate-limits.yml)
-- [Fin Ops](finops/robin-ai-finops.yml)
-- [Trust Center](https://security.robinai.com)
-- [Privacy Policy](https://robinai.com/privacy)
-- [Terms of Service](https://robinai.com/terms)
-- [Blog](https://robinai.com/news-and-resources/blog)
-- [Newsroom](https://robinai.com/news-and-resources)
-- [Careers](https://robinai.com/company/careers)
-- [Company](https://robinai.com/company)
-- [Contact](https://robinai.com/contact)
 - [Support](https://robinai.com/help)
-- [LinkedIn](https://www.linkedin.com/company/robinai)
-- [Twitter](https://twitter.com/Robin_LegalAI)
-- [YouTube](https://www.youtube.com/@robinaichannel)
-- [GitHub Organization](https://github.com/ai-robin)
-- [Marketplace](https://aws.amazon.com/marketplace/reviews/reviews-list/prodview-zvgmcfv4tqtma)
-- [Marketplace](https://marketplace.microsoft.com/en-in/product/office/WA200006060)
-- [Integration](https://robinai.com/robin-api)
-- [Customers](undefined)
-- [Partners](undefined)
-- [Certifications](undefined)
-- [Office](undefined)
-- [Features](undefined)
-- [Use Cases](undefined)
-- [Integrations](undefined)
-- [Company Status](undefined)
+- [Blog](https://robinai.com/news-and-resources/blog)
+- [Trust centre](https://security.robinai.com)
+- [Terms of service](https://robinai.com/terms)
+- [Privacy policy](https://robinai.com/privacy)
+- [GitHub](https://github.com/ai-robin)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
-**URL:** https://apievangelist.com
+**Kin Score 37.4** — thin · rubric 0.24.0 · scored 2026-10-17
+
+| Facet | Score |
+|---|---|
+| Discoverability | 67.0 |
+| Contract quality | 55.0 |
+| Contract governance | 13.6 |
+| Operational transparency | 2.6 |
+| Developer ergonomics | 38.1 |
+| Access clarity | 35.5 |
+
+**Agent readiness 19.6** — agent-aware
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | documented (partial credit) |
+| MCP Server | — |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | — |
+| Error Semantics | — |
+| OpenAPI Examples | — |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | — |
+| Agent Skills | — |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+
+**Regulatory alignment 21.4** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/robin-ai/](https://apis.io/providers/robin-ai/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Robin AI: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/robin-ai/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
