@@ -88,7 +88,7 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Robin Ai Agentic Access](https://apis.io/agentic-access/robin-ai/robin-ai-agentic-access/)
+- [Robin AI Agentic Access](https://apis.io/agentic-access/robin-ai/robin-ai-agentic-access/)
 
 #### JSON Schema (3)
 
@@ -102,7 +102,7 @@ The data models the API reads and writes.
 
 Data models expressed in JSON Structure.
 
-- [Robin Ai Document Structure](https://apis.io/json-structure/robin-ai/robin-ai-document-structure/)
+- [Robin AI Document Structure](https://apis.io/json-structure/robin-ai/robin-ai-document-structure/)
 
 #### JSON-LD (1)
 
@@ -120,9 +120,9 @@ The provider's domain terms, defined.
 
 Example requests and responses.
 
-- [Robin Ai Create Document Example](https://apis.io/examples/robin-ai/robin-ai-create-document-example/)
-- [Robin Ai Create Table Example](https://apis.io/examples/robin-ai/robin-ai-create-table-example/)
-- [Robin Ai List Table Results Example](https://apis.io/examples/robin-ai/robin-ai-list-table-results-example/)
+- [Robin AI Create Document Example](https://apis.io/examples/robin-ai/robin-ai-create-document-example/)
+- [Robin AI Create Table Example](https://apis.io/examples/robin-ai/robin-ai-create-table-example/)
+- [Robin AI List Table Results Example](https://apis.io/examples/robin-ai/robin-ai-list-table-results-example/)
 
 #### Collections (6)
 
@@ -146,27 +146,27 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Robin Ai Authentication](https://apis.io/security/robin-ai/robin-ai-authentication/)
-- [Robin Ai Domain Security](https://apis.io/security/robin-ai/robin-ai-domain-security/)
-- [Robin Ai Trust Center](https://apis.io/security/robin-ai/robin-ai-trust-center/)
+- [Robin AI Authentication](https://apis.io/security/robin-ai/robin-ai-authentication/)
+- [Robin AI Domain Security](https://apis.io/security/robin-ai/robin-ai-domain-security/)
+- [Robin AI Trust Center](https://apis.io/security/robin-ai/robin-ai-trust-center/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Robin Ai Plans Pricing](https://apis.io/plans/robin-ai/robin-ai-plans-pricing/)
+- [Robin AI Plans Pricing](https://apis.io/plans/robin-ai/robin-ai-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Robin Ai Rate Limits](https://apis.io/rate-limits/robin-ai/robin-ai-rate-limits/)
+- [Robin AI Rate Limits](https://apis.io/rate-limits/robin-ai/robin-ai-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Robin Ai Finops](https://apis.io/finops/robin-ai/robin-ai-finops/)
+- [Robin AI Finops](https://apis.io/finops/robin-ai/robin-ai-finops/)
 
 ## Where to find this API
 
@@ -177,6 +177,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 - [Pricing](https://robinai.com/pricing)
 - [Support](https://robinai.com/help)
 - [Blog](https://robinai.com/news-and-resources/blog)
+- [Compliance](https://robinai.com/security)
 - [Trust centre](https://security.robinai.com)
 - [Terms of service](https://robinai.com/terms)
 - [Privacy policy](https://robinai.com/privacy)
@@ -184,18 +185,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 37.4** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 38.6** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 67.0 |
-| Contract quality | 55.0 |
+| Discoverability | 67.9 |
+| Contract quality | 62.7 |
 | Contract governance | 13.6 |
-| Operational transparency | 2.6 |
-| Developer ergonomics | 38.1 |
-| Access clarity | 35.5 |
+| Operational transparency | 4.8 |
+| Developer ergonomics | 39.3 |
+| Access clarity | 33.0 |
 
-**Agent readiness 19.6** — agent-aware
+**Agent readiness 31.2** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -205,8 +206,8 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | MCP Server | — |
 | Auth Clarity | bearer (partial credit) |
 | Idempotency | — |
-| Error Semantics | — |
-| OpenAPI Examples | — |
+| Error Semantics | verified |
+| OpenAPI Examples | partial |
 | Rate Limit Signal | derived (partial credit) |
 | Event Surface Described | — |
 | Agent Skills | — |
@@ -218,8 +219,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | paginated |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 21.4** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 15.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/robin-ai/](https://apis.io/providers/robin-ai/).
 
